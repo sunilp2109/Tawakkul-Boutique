@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf6ef">
+  <meta name="description" content="Explore personalized prayer mats by Tawakkul Boutique. Choose a shade and preview a name in gold.">
+  <title>Tawakkul Boutique | Personalized Prayer Mats</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preload" href="assets/courtyard.webp" as="image">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner shell">
+      <a class="brand" href="#home" aria-label="Tawakkul Boutique home">
+        <img src="assets/tawakkul-logo.webp" alt="Tawakkul Boutique" width="471" height="185">
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#collection">Collection</a>
+        <a href="#personalize">Personalize</a>
+        <a href="#craft">Our craft</a>
+      </nav>
+      <button class="bag-button" id="open-bag" type="button" aria-haspopup="dialog">
+        <span class="bag-icon" aria-hidden="true"></span>
+        <span class="bag-label">Bag</span> <span class="bag-count" id="bag-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="showroom" id="home" aria-labelledby="hero-title">
+      <div class="stage">
+        <img id="velvet" hidden alt="" src="assets/maroon-detail.webp">
+        <div class="palace"></div>
+        <div class="title">
+          <p class="eyebrow">Tawakkul Boutique</p>
+          <h1 id="hero-title">Prayer mats, <em>made yours.</em></h1>
+        </div>
+        <div class="rail" role="group" aria-label="Prayer mat colours"></div>
+        <div class="picker">
+          <button type="button" id="previous" aria-label="Previous shade">←</button>
+          <div><h2 id="shade" aria-live="polite">Burnt Maroon</h2>
+          <div id="dots"></div></div>
+          <button type="button" id="next" aria-label="Next shade">→</button>
+        </div>
+        <a href="#personalize" class="button button-dark design">Personalize this mat <span aria-hidden="true">↗</span></a>
+        <a class="tour" href="#collection">Explore shades ↓</a>
+        <button class="replay" type="button">↻ &nbsp; Replay reveal</button>
+        <div class="drape left" aria-hidden="true"></div><div class="drape right" aria-hidden="true"></div>
+      </div>
+      <div id="collection"></div>
+    </section>
+
+    <section class="personalizer section-spacing" id="personalize" aria-labelledby="personalize-title">
+      <form id="personalizer-form" class="personalizer-layout shell">
+        <div class="personalizer-meta">
+          <header class="section-heading">
+            <p class="eyebrow">Make it yours</p>
+            <h2 id="personalize-title">A name in gold.</h2>
+            <p>Choose your mat and see how your name will sit just below the fringe.</p>
+          </header>
+          <fieldset class="color-field">
+            <legend>Mat colour <span id="selected-color">Burnt Maroon</span></legend>
+            <div id="color-options" class="color-options"></div>
+          </fieldset>
+        </div>
+        <figure class="preview">
+          <div class="preview-stage" id="preview-stage">
+            <img src="assets/burnt-maroon-preview.webp" id="preview-image" alt="Burnt Maroon prayer mat" width="940" height="705">
+            <bdi class="painted-name" id="preview-name" dir="auto">Maryam</bdi>
+          </div>
+          <figcaption><span><i class="live-dot"></i> Live preview</span><span id="preview-color">Burnt Maroon</span></figcaption>
+        </figure>
+        <div class="personalizer-controls">
+          <div class="lettering-field">
+            <label for="name-input">Name on the mat</label>
+            <fieldset class="script-options">
+              <legend class="screen-reader">Lettering language</legend>
+              <label><input type="radio" name="script" value="en" checked><span>English</span></label>
+              <label><input type="radio" name="script" value="ar"><span lang="ar">العربية</span></label>
+            </fieldset>
+            <input id="name-input" name="name" type="text" maxlength="24" placeholder="e.g. Maryam" dir="auto" required aria-describedby="name-help">
+            <div class="name-help"><span id="name-help">Enter a name in English or Arabic.</span><span id="name-length" aria-hidden="true">0 / 24</span></div>
+          </div>
+          <div class="purchase">
+            <div class="price"><strong id="demo-price"></strong><small>Demo price</small></div>
+            <button class="button button-dark" type="submit">Add to demo bag <span aria-hidden="true">↗</span></button>
+          </div>
+          <p class="preview-note">The hand-applied finish may vary from the preview.</p>
+        </div>
+      </form>
+    </section>
+
+    <section class="craft section-spacing shell" id="craft" aria-labelledby="craft-title">
+      <div class="craft-photo">
+        <img src="assets/painted-name.webp" alt="Close-up of a name painted in gold on a Royal Blue prayer mat" width="564" height="635" loading="lazy">
+      </div>
+      <div class="craft-copy section-heading">
+        <p class="eyebrow">Our craft</p>
+        <h2 id="craft-title">Finished by hand.</h2>
+        <p>Each name is traced with a heat pen and finished in gold acrylic paint. The gold catches the light against the fabric, just below the fringe.</p>
+        <a class="text-link" href="#personalize">Design yours <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner shell">
+      <a href="#home" aria-label="Tawakkul Boutique home"><img src="assets/tawakkul-logo.webp" alt="Tawakkul Boutique" width="471" height="185"></a>
+      <p>Personalized prayer mats</p>
+      <a class="text-link" href="https://www.instagram.com/tawakkul__boutique/" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">↗</span></a>
+    </div>
+  </footer>
+
+  <dialog id="bag-dialog" class="bag-dialog" aria-labelledby="bag-title">
+    <div class="dialog-body">
+      <header class="dialog-header">
+        <div><p class="eyebrow">Tawakkul Boutique</p><h2 id="bag-title">Your demo bag</h2></div>
+        <button class="close-bag" type="button" aria-label="Close bag" autofocus>×</button>
+      </header>
+      <div id="bag-items"></div>
+      <div id="bag-summary" class="bag-summary" hidden>
+        <div><span>Subtotal</span><strong id="bag-total"></strong></div>
+        <button id="complete-demo" class="button button-dark" type="button">Complete demo <span aria-hidden="true">↗</span></button>
+      </div>
+      <div id="demo-confirmation" class="demo-confirmation" hidden>
+        <p role="status">Demo complete. Your selections stayed on this device and no payment was taken.</p>
+        <button class="button button-dark" id="return-to-site" type="button">Back to the boutique</button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
